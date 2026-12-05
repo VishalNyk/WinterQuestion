@@ -1,1 +1,1 @@
-export const QUESTION = "Why do Vishal love cold nights?";
+export const QUESTION = "Why does Vishal find comfort in cold, quiet nights?";
